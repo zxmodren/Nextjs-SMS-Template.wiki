@@ -1,6 +1,6 @@
 # Project Name
 
-Welcome to our project wiki!
+Nextjs-SMS-Template
 
 ## Introduction
 
